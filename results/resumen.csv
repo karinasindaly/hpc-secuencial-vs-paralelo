@@ -1,0 +1,6 @@
+workers,tiempo_promedio_s,speedup,eficiencia
+1,6.516,1.00,1.00
+2,3.576,1.82,0.91
+4,2.047,3.18,0.80
+8,2.195,2.97,0.37
+secuencial,6.540,,
